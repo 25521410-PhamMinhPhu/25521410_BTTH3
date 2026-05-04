@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1777866539 source:d:\codeblocks\oop\lab3\nhanviensx\cnhanviensx.cpp
+	"cNhanVienSX.h"
+	<iostream>
+	<iomanip>
+
+1777866190 d:\codeblocks\oop\lab3\nhanviensx\cnhanviensx.h
+	<string>
+
+1777866608 source:d:\codeblocks\oop\lab3\nhanviensx\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+	"cNhanVienSX.h"
+	<iomanip>
+
